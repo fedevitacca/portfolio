@@ -1,301 +1,356 @@
 <!doctype html>
 <html lang="es-AR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio personal de Federico Vitacca. Formación, básquet, madrij y cocina.">
-    <title>Federico Vitacca · Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="contenido.js" defer></script>
-    <script src="portfolio.js" defer></script>
-  </head>
-  <body>
-    <a class="skip" href="#inicio">Saltar al contenido</a>
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="signature" href="#inicio"><span class="mark" aria-hidden="true">FV</span><span data-fill="nombre">Federico Vitacca</span></a>
-        <nav class="switch" aria-label="Vistas del portfolio">
-          <a href="#trayectoria">Trayectoria</a>
-          <a href="#sobre-mi">Sobre mí</a>
-        </nav>
-        <a class="contact-link" href="#contacto">Contacto</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Federico Vitacca · Portfolio</title>
+  <link rel="stylesheet" href="encabezado.css">
+  <link rel="stylesheet" href="fotos-portada.css">
+  <link rel="stylesheet" href="trayectoria.css">
+  <link rel="stylesheet" href="entrada.css">
+  <script src="entrada.js" defer></script>
+  <script src="encabezado.js" defer></script>
+  <script src="fotos-portada.js" defer></script>
+  <script src="trayectoria.js" defer></script>
+</head>
+<body>
+  <dialog class="site-intro" aria-labelledby="entry-title">
+    <div class="entry-layout">
+      <div class="entry-identity">
+        <p>Portfolio personal</p>
+        <h2 id="entry-title">Federico <span>Vitacca</span></h2>
       </div>
-    </header>
+      <div class="entry-dial">
+        <button class="entry-button" type="button" autofocus>Entrar</button>
+      </div>
+      <button class="sound-toggle entry-sound" type="button" data-sound-toggle aria-label="Sonido" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="sound-waves" d="M15 9a4.1 4.1 0 0 1 0 6m3-9a8.2 8.2 0 0 1 0 12"/><path class="sound-off" d="m15 9 6 6m0-6-6 6"/></svg>
+        <span data-sound-label>Sonido activado</span>
+      </button>
+    </div>
+  </dialog>
 
-    <main class="wrap" id="inicio" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <h1 id="hero-title">Hola, soy <em>Fede.</em></h1>
-          <p data-fill="presentacion">Estudié en TIC y estoy adelantando materias en UBA XXI. Me gusta asumir responsabilidades en los equipos de los que formo parte.</p>
-          <a class="hero-link" href="#trayectoria">Explorá mi trayectoria</a>
+  <header class="site-header" tabindex="-1">
+    <div class="header-layout">
+      <div class="identity">
+        <h1>Federico Vitacca</h1>
+        <p>Portfolio personal</p>
+      </div>
+
+      <div class="header-navigation">
+        <fieldset class="section-switch">
+          <legend class="sr-only">Secciones del portfolio</legend>
+          <label><input class="sr-only" type="radio" name="seccion" value="trayectoria" aria-controls="trayectoria" checked><span>Trayectoria</span></label>
+          <label><input class="sr-only" type="radio" name="seccion" value="sobre-mi" aria-controls="sobre-mi"><span>Sobre mí</span></label>
+        </fieldset>
+        <div class="reading-progress" role="progressbar" aria-label="Avance en la página" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span class="reading-marker" aria-hidden="true"></span>
         </div>
-        <nav class="concept-deck" aria-label="Temas principales">
-          <a class="snapshot snap-formation" href="#formacion">
-            <span class="snapshot-art snapshot-school" aria-hidden="true"><b>TIC</b><small>UBA XXI</small></span>
-            <span class="snapshot-label">Formación</span>
-          </a>
-          <a class="snapshot snap-leadership" href="#liderazgo">
-            <img class="snapshot-art" src="assets/basquet-equipo.webp" alt="" width="120" height="122">
-            <span class="snapshot-label">Liderazgo</span>
-          </a>
-          <a class="snapshot snap-goals" href="#proyeccion">
-            <span class="snapshot-art snapshot-plan" aria-hidden="true"><b>2</b><small>años</small></span>
-            <span class="snapshot-label">Logros y metas</span>
-          </a>
-        </nav>
-      </section>
+      </div>
 
-      <div class="explorer">
-        <section class="collection" id="trayectoria" tabindex="-1" aria-labelledby="trajectory-title">
-          <div class="collection-heading">
-            <h2 id="trajectory-title">Trayectoria</h2>
-            <p>Formación, liderazgo y próximos pasos.</p>
+      <div class="profile-links">
+        <!-- Agregar los enlaces cuando estén disponibles. -->
+        <span>LinkedIn</span>
+        <span>CV</span>
+        <button class="sound-toggle header-sound" type="button" data-sound-toggle aria-label="Sonido" aria-pressed="true" title="Silenciar sonido" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="sound-waves" d="M15 9a4.1 4.1 0 0 1 0 6m3-9a8.2 8.2 0 0 1 0 12"/><path class="sound-off" d="m15 9 6 6m0-6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="photo-stage">
+      <div class="photo-deck" role="group" aria-label="Cuatro fotos de mi recorrido">
+        <figure class="photo-square square-school">
+          <img src="assets/secundaria-tic.webp" alt="Foto grupal de la secundaria en TIC." width="1280" height="960">
+        </figure>
+        <figure class="photo-square square-experience">
+          <img src="assets/tic-experience.webp" alt="Presentación de Studium 360 con mi equipo en TIC Experience." width="960" height="1280">
+        </figure>
+        <figure class="photo-square square-team">
+          <img src="assets/basquet-juego.webp" alt="Un partido de básquet con la camiseta de Buchardo." width="848" height="1280">
+        </figure>
+        <figure class="photo-square square-community">
+          <img src="assets/madrij-aire-libre.webp" alt="Una actividad al aire libre con el grupo de madrijato." width="1280" height="960">
+        </figure>
+      </div>
+    </div>
+
+    <section class="journey" id="trayectoria" aria-labelledby="trayectoria-titulo">
+      <div class="journey-showcase">
+        <div class="journey-container">
+          <header class="journey-intro" data-journey-reveal>
+            <h2 id="trayectoria-titulo">Trayectoria</h2>
+            <p>En la escuela, en la cancha y como madrij aprendí a organizarme, asumir responsabilidades y acompañar a un equipo.</p>
+          </header>
+
+          <div class="journey-stack">
+            <details class="journey-card journey-school" id="formacion" data-journey-reveal>
+              <summary>
+                <span class="journey-poster">
+                  <strong>Formación escolar</strong>
+                  <span class="journey-toggle" aria-hidden="true"></span>
+                  <img class="poster-photo poster-photo-back" src="assets/secundaria-tic.webp" alt="" width="1280" height="960" loading="lazy">
+                  <img class="poster-photo poster-photo-front" src="assets/tic-experience.webp" alt="" width="960" height="1280" loading="lazy">
+                </span>
+                <span class="journey-caption">De TIC y Studium 360 a UBA XXI</span>
+              </summary>
+              <div class="journey-body">
+                <div class="journey-rows">
+                  <div><h3>Secundaria en TIC</h3><p>En la secundaria cursé la orientación TIC.</p><p class="journey-prompt">[Contá qué te interesó de TIC y qué aprendiste trabajando con otros.]</p></div>
+                  <div><h3>TIC Experience</h3><p>Presenté Studium 360 con mi equipo en la TIC Experience.</p><p class="journey-prompt">[Contá cuál fue tu aporte y cómo se repartieron el trabajo para la presentación.]</p></div>
+                  <div><h3>Adelantar materias</h3><p>Aprobé cuatro parciales de Sociedad y Estado y Pensamiento Científico en UBA XXI, como parte de mi preparación para Kinesiología y Fisiatría.</p><p class="journey-prompt">[Contá por qué decidiste adelantar materias, cómo organizaste el estudio y qué objetivo perseguís.]</p></div>
+                </div>
+                <div class="journey-gallery">
+                  <figure><img src="assets/secundaria-tic.webp" alt="Foto grupal de la secundaria en TIC." width="1280" height="960" loading="lazy"><figcaption>Secundaria en TIC</figcaption></figure>
+                  <figure><img src="assets/tic-experience.webp" alt="Mi equipo con el proyecto Studium 360 en TIC Experience." width="960" height="1280" loading="lazy"><figcaption>Presentación de Studium 360</figcaption></figure>
+                </div>
+              </div>
+            </details>
+
+            <details class="journey-card journey-team" id="basquet" data-journey-reveal>
+              <summary>
+                <span class="journey-poster">
+                  <strong>Básquet en Buchardo</strong>
+                  <span class="journey-toggle" aria-hidden="true"></span>
+                  <img class="poster-photo poster-photo-back" src="assets/basquet-equipo.webp" alt="" width="960" height="1280" loading="lazy">
+                  <img class="poster-photo poster-photo-front" src="assets/basquet-juego.webp" alt="" width="848" height="1280" loading="lazy">
+                </span>
+                <span class="journey-caption">Mi recorrido como jugador y capitán</span>
+              </summary>
+              <div class="journey-body">
+                <div class="journey-rows">
+                  <div><h3>De jugador a capitán</h3><p>En Buchardo asumí la responsabilidad de ser capitán. Ese rol me dio un lugar para organizar al equipo y alentarlo en la cancha.</p><p class="journey-prompt">[Contá cuándo empezaste a jugar y qué cambió cuando pasaste a ser capitán.]</p></div>
+                  <div><h3>Alentar y comunicar</h3><p>Como capitán, parte de mi tarea es animar al equipo y ayudarlo a recuperar el foco.</p><p><a href="#comunicacion">Ver cómo encaro ese momento</a></p></div>
+                </div>
+                <div class="journey-gallery">
+                  <figure><img src="assets/basquet-juego.webp" alt="Un partido de básquet con la camiseta de Buchardo." width="848" height="1280" loading="lazy"><figcaption>En la cancha</figcaption></figure>
+                  <figure><img src="assets/basquet-equipo.webp" alt="El equipo de Buchardo reunido en la cancha." width="960" height="1280" loading="lazy"><figcaption>Con el equipo de Buchardo</figcaption></figure>
+                </div>
+              </div>
+            </details>
+
+            <details class="journey-card journey-community" id="madrijato" data-journey-reveal>
+              <summary>
+                <span class="journey-poster">
+                  <strong>Madrijato</strong>
+                  <span class="journey-toggle" aria-hidden="true"></span>
+                  <img class="poster-photo poster-photo-back" src="assets/madrij-grupo.webp" alt="" width="1280" height="960" loading="lazy">
+                  <img class="poster-photo poster-photo-front" src="assets/madrij-aire-libre.webp" alt="" width="1280" height="960" loading="lazy">
+                </span>
+                <span class="journey-caption">Organizar actividades, escuchar y acompañar</span>
+              </summary>
+              <div class="journey-body">
+                <div class="journey-rows">
+                  <div><h3>Mi recorrido como madrij</h3><p>Como madrij acompaño a chicos en actividades grupales. Preparar una actividad también implica escuchar al grupo y adaptarla cuando hace falta.</p><p class="journey-prompt">[Contá cómo empezaste, a quiénes acompañaste y qué responsabilidades fuiste asumiendo.]</p></div>
+                  <div><h3>Escuchar y aconsejar</h3><p class="journey-prompt">[Elegí una situación en la que alguien necesitó tu ayuda. Contá cómo entendiste lo que pasaba y qué hiciste para acompañarlo.]</p></div>
+                </div>
+                <div class="journey-gallery">
+                  <figure><img src="assets/madrij-aire-libre.webp" alt="Actividad al aire libre con el grupo de madrijato." width="1280" height="960" loading="lazy"><figcaption>Una salida con el grupo</figcaption></figure>
+                  <figure><img src="assets/madrij-grupo.webp" alt="Chicos y madrijim juntos en una galería al aire libre." width="1280" height="960" loading="lazy"><figcaption>Con el grupo de madrijato</figcaption></figure>
+                </div>
+              </div>
+            </details>
           </div>
-          <div class="story-flow">
-            <article class="story tone-sky" id="formacion" data-reveal tabindex="-1" aria-labelledby="formacion-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="formacion-titulo">Formación</h3>
-                  <p>De la secundaria en TIC a mis primeras materias en la UBA.</p>
+        </div>
+      </div>
+
+      <div class="journey-container">
+        <section class="journey-leadership" aria-labelledby="liderazgo-titulo" data-journey-reveal>
+          <header class="leadership-heading">
+            <h3 id="liderazgo-titulo">Cómo me organizo y lidero</h3>
+            <p>Elegí un disco para ver cómo pongo en práctica lo que aprendí.</p>
+          </header>
+
+          <fieldset class="leadership-discs">
+            <legend class="sr-only">Formas de organizarme y liderar</legend>
+            <label class="disc-option disc-planning">
+              <input class="sr-only" type="radio" name="liderazgo" aria-controls="liderazgo-planificar" checked>
+              <span class="disc-face" aria-hidden="true"><span class="disc-center"></span></span>
+              <span class="disc-label">Planificar</span>
+            </label>
+            <label class="disc-option disc-speaking">
+              <input class="sr-only" type="radio" name="liderazgo" aria-controls="liderazgo-comunicar">
+              <span class="disc-face" aria-hidden="true"><span class="disc-center"></span></span>
+              <span class="disc-label">Comunicar</span>
+            </label>
+            <label class="disc-option disc-listening">
+              <input class="sr-only" type="radio" name="liderazgo" aria-controls="liderazgo-acompanar">
+              <span class="disc-face" aria-hidden="true"><span class="disc-center"></span></span>
+              <span class="disc-label">Acompañar</span>
+            </label>
+            <label class="disc-option disc-composure">
+              <input class="sr-only" type="radio" name="liderazgo" aria-controls="liderazgo-calma">
+              <span class="disc-face" aria-hidden="true"><span class="disc-center"></span></span>
+              <span class="disc-label">Mantener la calma</span>
+            </label>
+          </fieldset>
+
+          <div class="leadership-console">
+            <div class="leadership-readout">
+              <div class="leadership-wave" role="group" aria-label="Elegir una habilidad en la onda">
+                <div class="wave-track">
+                  <svg viewBox="0 0 360 72" preserveAspectRatio="none" aria-hidden="true">
+                    <path id="leadership-wave-path" d="M-38 56C0 56 8 22 49 22S93 56 132 56 175 22 217 22 264 56 304 56 349 22 388 22 435 56 475 56"/>
+                    <use href="#leadership-wave-path" x="-37"/>
+                    <use href="#leadership-wave-path" x="-71"/>
+                    <use href="#leadership-wave-path" x="30"/>
+                  </svg>
+                  <button class="wave-point wave-planning" id="liderazgo-planificar" type="button" aria-pressed="true"><span>Planificar</span></button>
+                  <button class="wave-point wave-speaking" id="liderazgo-comunicar" type="button" aria-pressed="false"><span>Comunicar</span></button>
+                  <button class="wave-point wave-listening" id="liderazgo-acompanar" type="button" aria-pressed="false"><span>Acompañar</span></button>
+                  <button class="wave-point wave-composure" id="liderazgo-calma" type="button" aria-pressed="false" aria-label="Mantener la calma"><span>Calma</span></button>
                 </div>
-                <div class="story-art art-education" aria-hidden="true"><span>TIC</span><span>UBA XXI</span></div>
-              </header>
-              <div class="story-content">
-                <details class="chapter" id="secundaria"><summary>Mi secundaria en TIC</summary>
-                  <div class="chapter-body">
-                    <p data-fill="secundaria">[Contá qué te marcó de la secundaria en TIC y qué aprendizajes te llevaste.]</p>
-                  <figure class="school-photo" data-school-photo="fotoSecundaria" data-alt="Mi secundaria en TIC">
-                      <figcaption>Espacio para una foto de la secundaria</figcaption>
-                    </figure>
-                  </div>
-                </details>
-                <details class="chapter" id="tic-experience"><summary>TIC Experience</summary>
-                  <div class="chapter-body">
-                    <p>Formé parte de TIC Experience.</p>
-                    <p data-fill="ticExperience">[¿En qué consistió la experiencia, qué rol tuviste y qué aprendiste al participar?]</p>
-                  <figure class="school-photo" data-school-photo="fotoTicExperience" data-alt="Mi participación en TIC Experience">
-                      <figcaption>Espacio para una foto de TIC Experience</figcaption>
-                    </figure>
-                  </div>
-                </details>
-                <details class="chapter" id="uba-xxi"><summary>Adelantar materias en UBA XXI</summary>
-                  <div class="chapter-body uba-chapters">
-                    <p>Empecé a adelantar materias de la Licenciatura en Kinesiología y Fisiatría a través de UBA XXI.</p>
-                    <details class="chapter" id="materias">
-                      <summary>Las materias que preparé</summary>
-                      <div class="chapter-body">
-                        <dl class="evidence">
-                          <div><dt>Introducción al Conocimiento de la Sociedad y el Estado</dt><dd>2 parciales aprobados</dd></div>
-                          <div><dt>Introducción al Pensamiento Científico</dt><dd>2 parciales aprobados</dd></div>
-                        </dl>
-                      </div>
-                    </details>
-                    <details class="chapter"><summary>Por qué decidí adelantar y cómo me organicé</summary>
-                      <div class="chapter-body"><p data-fill="materias">[Contá qué te motivó a adelantar materias, cómo combinaste el estudio con tus otras actividades y qué buscás conseguir.]</p></div>
-                    </details>
-                    <details class="chapter"><summary>Mis objetivos en la facultad</summary>
-                      <div class="chapter-body"><p data-fill="trayectoria">[Contá cómo fueron cambiando tus prioridades en la facu y cómo las convertís en un plan.]</p></div>
-                    </details>
-                  </div>
-                </details>
               </div>
-            </article>
-            <article class="story tone-green" id="liderazgo" data-reveal tabindex="-1" aria-labelledby="liderazgo-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="liderazgo-titulo">Liderazgo y compromiso</h3>
-                <p data-fill="liderazgo">Me gusta asumir responsabilidades y estar presente para el grupo. Lo practico como capitán y como madrij.</p>
-                </div>
-                <a class="story-art art-photo" href="#basquet" aria-label="Abrir mi recorrido en el básquet">
-                  <img src="assets/basquet-equipo.webp" alt="" width="320" height="195" loading="lazy">
-                </a>
-              </header>
-              <div class="story-content">
-                <details class="chapter experience" id="basquet"><summary>
-                    <img src="assets/basquet-equipo.webp" alt="" width="64" height="48" loading="lazy">
-                    <span>Básquet en Buchardo<small>Trayectoria, capitanía y aliento</small></span>
-                  </summary>
-                  <div class="chapter-body experience-body">
-                    <p>Juego en Buchardo, donde también asumí el rol de capitán.</p>
-                    <details class="chapter" id="trayectoria-basquet"><summary>Mi recorrido en el básquet</summary>
-                      <div class="chapter-body"><p data-fill="trayectoriaBasquet">[Contá cuándo empezaste a jugar, qué etapas atravesaste en el club y cómo llegaste a ser capitán.]</p></div>
-                    </details>
-                    <details class="chapter" id="capitan"><summary>Como capitán</summary>
-                      <div class="chapter-body">
-                        <p data-fill="capitan">[Una decisión difícil que tomaste como capitán. Contá cómo la comunicaste y qué aprendiste del equipo.]</p>
-                        <div class="gallery" aria-label="Fotos de partido">
-                          <a href="assets/basquet-juego.webp" data-photo><img src="assets/basquet-juego.webp" loading="lazy" alt="Federico con la camiseta número 12 durante un partido." width="160" height="115"><span>En juego</span></a>
-                          <a href="assets/basquet-tiro.webp" data-photo><img src="assets/basquet-tiro.webp" loading="lazy" alt="Un lanzamiento disputado por un defensor." width="160" height="115"><span>Un lanzamiento</span></a>
-                          <a href="assets/basquet-cancha.webp" data-photo><img src="assets/basquet-cancha.webp" loading="lazy" alt="Federico y otros jugadores en la cancha cubierta." width="160" height="115"><span>En la cancha</span></a>
-                        </div>
-                      </div>
-                    </details>
-                    <details class="chapter" id="alentar"><summary>Alentar al equipo</summary>
-                      <div class="chapter-body">
-                        <div class="feature-photo">
-                          <a href="assets/basquet-equipo.webp" data-photo><img src="assets/basquet-equipo.webp" loading="lazy" alt="El equipo de Buchardo reunido en la cancha." width="300" height="220"><span>El equipo de Buchardo</span></a>
-                          <p data-fill="oratoria">[Contá una arenga que recuerdes. ¿Qué necesitaba escuchar el equipo y cómo elegiste decirlo?]</p>
-                        </div>
-                      </div>
-                    </details>
-                    <details class="chapter" id="vestuario"><summary>En el vestuario</summary>
-                      <div class="chapter-body">
-                        <div class="gallery" aria-label="Fotos del equipo en el vestuario">
-                          <a href="assets/basquet-vestuario.webp" data-photo><img src="assets/basquet-vestuario.webp" loading="lazy" alt="Jugadores de Buchardo junto a sus camisetas en el piso." width="160" height="115"><span>Las camisetas en el piso</span></a>
-                          <a href="assets/basquet-camisetas.webp" data-photo><img src="assets/basquet-camisetas.webp" loading="lazy" alt="Seis compañeros sostienen sus camisetas en el vestuario." width="160" height="115"><span>Con mis compañeros</span></a>
-                        </div>
-                      </div>
-                    </details>
-                  </div>
-                </details>
-                <details class="chapter experience" id="madrij"><summary>
-                    <img src="assets/madrij-grupo.webp" alt="" width="64" height="48" loading="lazy">
-                    <span>Madrijato<small>Trayectoria, acompañamiento y escucha</small></span>
-                  </summary>
-                  <div class="chapter-body experience-body">
-                    <p>Como madrij, acompaño a chicos en actividades grupales.</p>
-                    <details class="chapter" id="trayectoria-madrij"><summary>Mi recorrido en el madrijato</summary>
-                      <div class="chapter-body"><p data-fill="trayectoriaMadrij">[Contá cómo llegaste al madrijato, qué grupos acompañaste y cómo fueron cambiando tus responsabilidades.]</p></div>
-                    </details>
-                    <details class="chapter" id="acompanar"><summary>Actividades con el grupo</summary>
-                      <div class="chapter-body">
-                        <p data-fill="madrij">[Contá una actividad que preparaste, cómo la adaptaste al grupo y qué aprendiste.]</p>
-                        <div class="gallery" aria-label="Fotos de actividades como madrij">
-                          <a href="assets/madrij-grupo.webp" data-photo><img src="assets/madrij-grupo.webp" loading="lazy" alt="El grupo de chicos y madrijim en una galería al aire libre." width="160" height="115"><span>Con el grupo</span></a>
-                          <a href="assets/madrij-aire-libre.webp" data-photo><img src="assets/madrij-aire-libre.webp" loading="lazy" alt="Chicos y madrijim juntos bajo un árbol." width="160" height="115"><span>Al aire libre</span></a>
-                          <a href="assets/madrij-comunidad.webp" data-photo><img src="assets/madrij-comunidad.webp" loading="lazy" alt="Miembros del grupo leyendo juntos durante una actividad comunitaria." width="160" height="115"><span>En comunidad</span></a>
-                        </div>
-                      </div>
-                    </details>
-                    <details class="chapter" id="consejo"><summary>Escuchar y aconsejar</summary>
-                      <div class="chapter-body">
-                        <div class="feature-photo">
-                          <a href="assets/madrij-equipo.webp" data-photo><img src="assets/madrij-equipo.webp" loading="lazy" alt="Cuatro integrantes del grupo junto a una laguna." width="300" height="220"><span>Con el equipo</span></a>
-                          <p data-fill="consejo">[Contá una ocasión en la que alguien recurrió a vos y cómo lo ayudaste a pensar qué hacer.]</p>
-                        </div>
-                      </div>
-                    </details>
-                  </div>
-                </details>
-              </div>
-            </article>
-            <article class="story tone-wood" id="proyeccion" data-reveal tabindex="-1" aria-labelledby="proyeccion-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="proyeccion-titulo">Logros y metas</h3>
-                  <p>Lo que ya conseguí y cómo me organizo para los próximos dos años.</p>
-                </div>
-                <div class="story-art art-plan" aria-hidden="true">2 <span>años</span></div>
-              </header>
-              <div class="story-content">
-                <details class="chapter" id="logros"><summary>Lo que ya conseguí</summary>
-                  <div class="chapter-body milestones">
-                    <div><h4 data-fill="logroUnoTitulo">Adelantar materias en UBA XXI</h4><p data-fill="logroUno">Ya aprobé cuatro parciales entre Sociedad y Estado y Pensamiento Científico. <a href="#materias">Ver las materias</a></p></div>
-                    <div><h4 data-fill="logroDosTitulo">[Otro logro]</h4><p data-fill="logroDos">[Qué meta te propusiste, cómo la alcanzaste y por qué fue importante para vos.]</p></div>
-                  </div>
-                </details>
-                <details class="chapter" id="plan"><summary>Mi plan a dos años</summary>
-                  <div class="chapter-body"><ol class="timeline">
-                      <li><strong>Ahora</strong><p data-fill="planAhora">[Tu prioridad y el primer paso que estás dando.]</p></li>
-                      <li><strong>En un año</strong><p data-fill="planUnAno">[Qué avance esperás ver y cómo sabrías si vas bien.]</p></li>
-                      <li><strong>En dos años</strong><p data-fill="planDosAnos">[Dónde te ves y cómo pensás llegar ahí.]</p></li>
-                    </ol></div>
-                </details>
-              </div>
-            </article>
+            </div>
+            <div class="leadership-links">
+              <h4>Mis experiencias</h4>
+              <ul class="leadership-tiles">
+                <li><button class="leadership-tile tile-school" type="button" aria-label="Formación en TIC" aria-controls="preview-tic" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h4.5c1.5 0 2.7.7 3.5 1.5.8-.8 2-1.5 3.5-1.5H20v13h-4.5c-1.5 0-2.7.5-3.5 1.3-.8-.8-2-1.3-3.5-1.3H4zM12 7v12.7"/></svg>
+                  <span class="leadership-tooltip" aria-hidden="true">Formación en TIC</span>
+                </button></li>
+                <li><button class="leadership-tile tile-basket" type="button" aria-label="Básquet" aria-controls="preview-basquet" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m6 6 12 12M18 6 6 18M4 9c4.7.1 10.8 6.2 11 11M9 4c.1 4.7 6.2 10.8 11 11"/></svg>
+                  <span class="leadership-tooltip" aria-hidden="true">Básquet</span>
+                </button></li>
+                <li><button class="leadership-tile tile-group" type="button" aria-label="Madrijato" aria-controls="preview-madrij" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="2.8"/><path d="M6.5 19v-1.7a5.5 5.5 0 0 1 11 0V19M5.6 7.1a2.4 2.4 0 0 0 0 4.8M18.4 7.1a2.4 2.4 0 0 1 0 4.8M3 18v-.7a4 4 0 0 1 1.8-3.3m16.2 4v-.7a4 4 0 0 0-1.8-3.3"/></svg>
+                  <span class="leadership-tooltip" aria-hidden="true">Madrijato</span>
+                </button></li>
+              </ul>
+            </div>
+            <div class="leadership-links leadership-growth">
+              <h4>En desarrollo</h4>
+              <ul class="leadership-tiles">
+                <li><button class="leadership-tile tile-reflection" type="button" aria-label="Madurez emocional" aria-controls="preview-madurez" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 5.2 14a4.8 4.8 0 1 1 6.8-6.7 4.8 4.8 0 1 1 6.8 6.7zM4.5 12h4l1.3-2.2 2.2 4.5 1.5-2.3h5.8"/></svg>
+                  <span class="leadership-tooltip" aria-hidden="true">Madurez emocional</span>
+                </button></li>
+                <li><button class="leadership-tile tile-speech" type="button" aria-label="Oratoria" aria-controls="preview-oratoria" aria-expanded="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0m-6 6v4m-3 0h6"/></svg>
+                  <span class="leadership-tooltip" aria-hidden="true">Oratoria</span>
+                </button></li>
+              </ul>
+            </div>
+            <div class="leadership-previews" hidden>
+              <button type="button" class="leadership-preview-close" aria-label="Cerrar vista previa">×</button>
+              <section class="leadership-preview" id="preview-tic" hidden>
+                <img src="assets/tic-experience.webp" alt="" width="960" height="1280" loading="lazy">
+                <div><h4>Formación en TIC</h4><p>De presentar Studium 360 con mi equipo a adelantar materias en UBA XXI.</p><a href="#formacion" data-open-chapter>Ver mi formación</a></div>
+              </section>
+              <section class="leadership-preview" id="preview-basquet" hidden>
+                <img src="assets/basquet-equipo.webp" alt="" width="960" height="1280" loading="lazy">
+                <div><h4>Básquet</h4><p>En Buchardo aprendí a organizar y alentar al equipo como capitán.</p><a href="#basquet" data-open-chapter>Ver mi recorrido en Buchardo</a></div>
+              </section>
+              <section class="leadership-preview" id="preview-madrij" hidden>
+                <img src="assets/madrij-aire-libre.webp" alt="" width="1280" height="960" loading="lazy">
+                <div><h4>Madrijato</h4><p>Acompaño a chicos y adapto las actividades a lo que necesita el grupo.</p><a href="#madrijato" data-open-chapter>Ver mi recorrido como madrij</a></div>
+              </section>
+              <section class="leadership-preview" id="preview-madurez" hidden>
+                <div><h4>Madurez emocional</h4><p>Estoy aprendiendo a reconocer lo que me pasa antes de responder y a pedir ayuda cuando la necesito.</p><a href="#dificultades" data-chapter-dialog="dificultades" aria-haspopup="dialog" aria-controls="dificultades">Ver cómo afronto una dificultad</a></div>
+              </section>
+              <section class="leadership-preview" id="preview-oratoria" hidden>
+                <div><h4>Oratoria</h4><p>Quiero expresarme con claridad y encontrar las palabras para alentar al equipo bajo presión.</p><a href="#comunicacion">Ver cómo aliento al equipo</a></div>
+              </section>
+            </div>
           </div>
         </section>
 
-        <section class="collection collection-personal" id="sobre-mi" tabindex="-1" aria-labelledby="personal-title">
-          <div class="collection-heading">
-            <h2 id="personal-title">Sobre mí</h2>
-          </div>
-          <div class="story-flow">
-            <article class="story tone-paper" id="perfil" data-reveal tabindex="-1" aria-labelledby="perfil-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="perfil-titulo">Quién soy</h3>
-                  <p>Lo que valoro y lo que me mueve.</p>
-                </div>
-              </header>
-              <div class="story-content">
-                <p data-fill="perfil">[Contá qué te importa, qué te motiva y cómo se ve eso en tus decisiones cotidianas.]</p>
-              </div>
-            </article>
-            <article class="story tone-slate" id="herramientas" data-reveal tabindex="-1" aria-labelledby="herramientas-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="herramientas-titulo">Inteligencia emocional</h3>
-                  <p>Cómo reconozco lo que me pasa y elijo cómo actuar.</p>
-                </div>
-              </header>
-              <div class="story-content">
-                <details class="chapter"><summary>Reconocer lo que pasa</summary><div class="chapter-body"><p data-fill="reconocer">[Contá una situación que te costó y cómo llegaste a entender qué te estaba pasando.]</p></div></details>
-                <details class="chapter"><summary>Elegir cómo actuar</summary><div class="chapter-body"><p data-fill="actuar">[Qué herramientas usaste, cómo cuidaste tu rutina y qué cambió a partir de esa experiencia.]</p></div></details>
-              </div>
-            </article>
-            <article class="story tone-wood" id="cocina" data-reveal tabindex="-1" aria-labelledby="cocina-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="cocina-titulo">Cocina</h3>
-                <p>Ravioles caseros y otras preparaciones.</p>
-                </div>
-                <a class="story-art art-photo art-kitchen" href="#preparaciones" aria-label="Ver mis preparaciones">
-                  <img src="assets/cocina-ravioles.webp" alt="" width="320" height="195" loading="lazy">
-                </a>
-              </header>
-              <div class="story-content">
-                <p data-fill="cocina">La cocina se me da bien. Uno de los platos que preparo son los ravioles caseros.</p>
-                <details class="chapter" id="preparaciones"><summary>Mis preparaciones</summary>
-                  <div class="chapter-body"><div class="gallery" aria-label="Fotos de lo que cocino">
-                      <a href="assets/cocina-ravioles.webp" data-photo><img src="assets/cocina-ravioles.webp" loading="lazy" alt="Ravioles caseros sobre una bandeja enharinada." width="160" height="115"><span>Ravioles caseros</span></a>
-                      <a href="assets/cocina-fuente.webp" data-photo><img src="assets/cocina-fuente.webp" loading="lazy" alt="Una preparación casera en capas en una fuente de vidrio." width="160" height="115"><span>Preparación en fuente</span></a>
-                    </div></div>
-                </details>
-                <details class="chapter"><summary>Mi plato favorito</summary>
-                  <div class="chapter-body"><p data-fill="platoFavorito">[Contá qué plato te sale mejor, cómo aprendiste a hacerlo y para quién lo preparás.]</p></div>
-                </details>
-              </div>
-            </article>
-            <article class="story tone-sky" id="intereses" data-reveal tabindex="-1" aria-labelledby="intereses-titulo">
-              <header class="story-header">
-                <div class="story-intro">
-                  <h3 id="intereses-titulo">Mis intereses</h3>
-                  <p>Lo que disfruto hoy y lo que aprendí de otras etapas.</p>
-                </div>
-              </header>
-              <div class="story-content interest-grid">
-                <details class="chapter interest-card interest-now">
-                  <summary><span><small>Presente</small><strong data-fill="interesActualTitulo">Lo que disfruto hoy</strong></span></summary>
-                  <div class="chapter-body"><p data-fill="interesActual">[Contá qué disfrutás hacer hoy y qué te aporta.]</p><a href="#cocina">Ver lo que cocino</a></div>
-                </details>
-                <details class="chapter interest-card interest-then">
-                  <summary><span><small>Pasado</small><strong data-fill="interesPasadoTitulo">Lo que aprendí antes</strong></span></summary>
-                  <div class="chapter-body"><p data-fill="interesPasado">[Contá qué actividad formó parte de tu vida y qué habilidad te dejó.]</p></div>
-                </details>
-              </div>
-            </article>
-          </div>
-        </section>
-      </div>
-    </main>
+        <div class="journey-features">
+          <section class="journey-feature" id="comunicacion" aria-labelledby="comunicacion-titulo" data-journey-reveal>
+            <figure><img src="assets/basquet-equipo.webp" alt="El equipo de Buchardo reunido en la cancha." width="960" height="1280" loading="lazy"><figcaption>Con el equipo de Buchardo</figcaption></figure>
+            <div class="journey-feature-copy">
+              <h3 id="comunicacion-titulo">Hablar bajo presión</h3>
+              <p>Alentar al equipo es parte de ser capitán. Cuando un partido se complica, busco que mis compañeros recuperen la confianza y se concentren en lo que pueden hacer en ese momento.</p>
+              <details class="journey-note">
+                <summary>Una arenga que recuerdo <span class="journey-toggle" aria-hidden="true"></span></summary>
+                <div class="journey-note-body"><p class="journey-prompt">[Contá cómo venía el partido, qué le dijiste al equipo y cómo respondieron tus compañeros.]</p></div>
+              </details>
+            </div>
+          </section>
 
-    <footer class="wrap footer" id="contacto" tabindex="-1">
-      <p class="footer-quote" data-fill="frase">[Tu frase de inspiración]</p>
-      <h2>Contacto<span aria-hidden="true">.</span></h2>
-      <div class="footer-links"><a data-link="email">[Tu correo]</a><a data-link="linkedin">[Tu LinkedIn]</a><a href="#inicio">Volver arriba</a></div>
-    </footer>
+          <section class="journey-feature journey-feature-reverse" aria-labelledby="organizacion-titulo" data-journey-reveal>
+            <figure><img src="assets/tic-experience.webp" alt="El equipo de Studium 360 durante la TIC Experience." width="960" height="1280" loading="lazy"><figcaption>Presentación de Studium 360</figcaption></figure>
+            <div class="journey-feature-copy">
+              <h3 id="organizacion-titulo">Organizar un objetivo</h3>
+              <p>Presentar Studium 360 fue un objetivo de equipo. Adelantar materias en UBA XXI fue una decisión personal. Las dos experiencias me sirven para mostrar cómo paso de una meta a tareas concretas.</p>
+              <details class="journey-note">
+                <summary>Cómo repartí el trabajo <span class="journey-toggle" aria-hidden="true"></span></summary>
+                <div class="journey-note-body"><p class="journey-prompt">[Elegí uno de los dos casos. Contá qué tenías que entregar o preparar, cómo dividiste las tareas y qué ajustaste cuando hizo falta.]</p></div>
+              </details>
+            </div>
+          </section>
+        </div>
 
-    <dialog class="lightbox" aria-labelledby="foto-caption">
-      <div class="lightbox-top">
-        <span class="photo-count" aria-live="polite"></span>
-        <button class="photo-close" type="button" autofocus>Cerrar</button>
+        <div class="chapter-shapes" id="capitulos" data-shape="0" role="group" aria-label="Dificultades, logros y próximos pasos" data-journey-reveal>
+          <button class="chapter-shape shape-resilience" type="button" data-chapter-dialog="dificultades" aria-controls="dificultades" aria-haspopup="dialog">
+            <svg viewBox="0 0 210 150" aria-hidden="true" focusable="false"><path d="M-12 95C36 95 26 26 64 26s32 100 69 100 33-86 83-86M-12 118c52 0 39-69 77-69s29 89 70 89 35-58 85-58M-12 70c45 0 34-57 66-57 43 0 40 91 77 91 34 0 43-83 86-83"/></svg>
+            <span>Cómo respondo ante una dificultad</span><span class="shape-plus" aria-hidden="true">+</span>
+          </button>
+          <button class="chapter-shape shape-milestones" type="button" data-chapter-dialog="logros" aria-controls="logros" aria-haspopup="dialog">
+            <svg viewBox="0 0 210 150" aria-hidden="true" focusable="false"><circle cx="126" cy="58" r="48"/><circle cx="86" cy="91" r="48"/><circle cx="151" cy="106" r="39"/></svg>
+            <span>Logros hasta hoy</span><span class="shape-plus" aria-hidden="true">+</span>
+          </button>
+          <button class="chapter-shape shape-outlook" type="button" data-chapter-dialog="metas" aria-controls="metas" aria-haspopup="dialog">
+            <svg viewBox="0 0 210 150" aria-hidden="true" focusable="false"><path d="M15 133h59V99h51V66h50V29h35M15 114h43V80h48V47h48V12h56M37 150h55v-31h52V85h50V49h16"/></svg>
+            <span>De acá a dos años</span><span class="shape-plus" aria-hidden="true">+</span>
+          </button>
+        </div>
+
+        <dialog class="chapter-dialog shape-resilience" id="dificultades" aria-labelledby="dificultades-titulo">
+          <header class="chapter-dialog-heading">
+            <h3 id="dificultades-titulo">Cómo respondo ante una dificultad</h3>
+            <form method="dialog"><button type="submit" autofocus>Cerrar</button></form>
+          </header>
+          <div class="chapter-dialog-content">
+            <p>Cuando algo me preocupa, primero trato de identificar qué me está pasando. Entenderlo me ayuda a elegir cómo actuar y a cuidar los compromisos que ya asumí.</p>
+            <ol class="journey-steps">
+              <li><h4>Entender qué pasa</h4><p>Reconocer el problema y cómo me está afectando.</p></li>
+              <li><h4>Elegir cómo actuar</h4><p>Decidir qué puedo resolver y cuándo conviene pedir ayuda.</p></li>
+              <li><h4>Revisar qué funcionó</h4><p>Ver si el cambio me ayudó a retomar mi rutina y cumplir con el grupo.</p></li>
+            </ol>
+            <details class="journey-note">
+              <summary>Una situación que me hizo aprender <span class="journey-toggle" aria-hidden="true"></span></summary>
+              <div class="journey-note-body"><p class="journey-prompt">[Contá una situación que te haya costado, la herramienta que usaste y qué cambió después.]</p></div>
+            </details>
+          </div>
+        </dialog>
+
+        <dialog class="chapter-dialog shape-milestones" id="logros" aria-labelledby="logros-titulo">
+          <header class="chapter-dialog-heading">
+            <h3 id="logros-titulo">Logros hasta hoy</h3>
+            <form method="dialog"><button type="submit" autofocus>Cerrar</button></form>
+          </header>
+          <div class="chapter-dialog-content">
+            <ul class="journey-steps">
+              <li><h4>Studium 360</h4><p>Presenté el proyecto con mi equipo en TIC Experience.</p></li>
+              <li><h4>Cuatro parciales aprobados</h4><p>Adelanté Sociedad y Estado y Pensamiento Científico en UBA XXI.</p></li>
+              <li><h4>Capitanía en Buchardo</h4><p>Asumí la responsabilidad de representar y alentar al equipo.</p></li>
+            </ul>
+          </div>
+        </dialog>
+
+        <dialog class="chapter-dialog shape-outlook" id="metas" aria-labelledby="metas-titulo">
+          <header class="chapter-dialog-heading">
+            <h3 id="metas-titulo">De acá a dos años</h3>
+            <form method="dialog"><button type="submit" autofocus>Cerrar</button></form>
+          </header>
+          <div class="chapter-dialog-content">
+            <ol class="journey-steps">
+              <li><h4>Ahora</h4><p class="journey-prompt">[Escribí cuál es tu prioridad y el primer paso que ya estás dando.]</p></li>
+              <li><h4>En un año</h4><p class="journey-prompt">[Contá qué avance concreto te indicaría que vas bien.]</p></li>
+              <li><h4>En dos años</h4><p class="journey-prompt">[Contá dónde te gustaría estar y qué querés haber logrado para entonces.]</p></li>
+            </ol>
+          </div>
+        </dialog>
       </div>
-      <figure><img class="photo-full" alt=""><figcaption id="foto-caption"></figcaption></figure>
-      <div class="lightbox-nav">
-        <button class="photo-prev" type="button">Anterior</button>
-        <button class="photo-next" type="button">Siguiente</button>
-      </div>
-    </dialog>
-  </body>
+    </section>
+
+    <section class="journey" id="sobre-mi" aria-labelledby="sobre-mi-titulo" hidden>
+      <header class="journey-intro"><h2 id="sobre-mi-titulo">Sobre mí</h2><p>En preparación.</p></header>
+    </section>
+  </main>
+</body>
 </html>
