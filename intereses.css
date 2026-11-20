@@ -1,0 +1,150 @@
+.interests-intro {
+  padding: clamp(1.4rem, 5vw, 3.15rem);
+  border-radius: 1rem;
+  background: #2d4647;
+  color: #f7fafb;
+}
+.interests-intro h2 { font-size: clamp(2.3rem, 6.5vw, 5rem); line-height: .97; letter-spacing: -.065em; }
+.interests-intro p { max-width: 54ch; margin-top: .65rem; color: #dce8ef; font-size: clamp(1rem, 2vw, 1.2rem); }
+.interests-index { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; margin-top: clamp(1.1rem, 3vw, 1.8rem); }
+.interests-index a {
+  display: grid;
+  align-items: center;
+  min-height: 3.1rem;
+  padding: .45rem .7rem;
+  border-radius: .55rem;
+  background: var(--index-color, var(--pale-sky));
+  color: var(--index-ink, #172b2d);
+  font-weight: 600;
+  line-height: 1.18;
+  text-decoration: none;
+  transition: translate .2s ease, filter .2s ease;
+}
+.interests-index a:nth-child(1) { --index-color: var(--olive-wood); --index-ink: #fff; }
+.interests-index a:nth-child(2) { --index-color: var(--lavender-grey); }
+.interests-index a:nth-child(3) { --index-color: var(--granite); --index-ink: #fff; }
+.interests-index a:hover { translate: 0 -.16rem; filter: brightness(1.08); }
+.interests-index a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+.interest-chapter { margin-top: clamp(1.35rem, 5vw, 3.15rem); scroll-margin-top: .7rem; }
+.interest-cooking, .interest-making { padding: clamp(1rem, 3vw, 2rem); border-radius: 1rem; }
+.interest-cooking { background: var(--journey-background); color: #f7fafb; }
+.interest-making { background: color-mix(in srgb, var(--lavender-grey) 38%, #e7edf2); }
+.interest-section-heading { margin-bottom: .9rem; }
+.interest-section-heading h3, .interest-feature h3 { font-size: clamp(1.55rem, 3.6vw, 2.45rem); line-height: 1.08; letter-spacing: -.045em; }
+.interest-section-heading p, .interest-feature p { max-width: 52ch; margin-top: .5rem; }
+.cooking-book > summary {
+  display: grid;
+  grid-template-columns: clamp(3.65rem, 10vw, 6.2rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.6rem, 2vw, 1.15rem);
+  padding: .6rem clamp(.75rem, 2vw, 1.15rem);
+  border: 1px solid #c5d5e463;
+  border-radius: .8rem;
+  background: #365052;
+  transition: background .2s ease;
+}
+.cooking-book > summary:hover, .cooking-book[open] > summary { background: var(--granite); }
+.cooking-book-title { display: grid; gap: .2rem; }
+.cooking-book-title strong { font-size: clamp(1.14rem, 2.3vw, 1.6rem); line-height: 1.1; letter-spacing: -.025em; }
+.cooking-book-title > span { color: #e3edf2; font-size: clamp(.82rem, 1.6vw, .95rem); line-height: 1.3; }
+.cooking-book-preview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); min-height: 2.8rem; align-items: center; }
+.cooking-book-preview img { display: block; grid-row: 1; width: 100%; height: auto; aspect-ratio: .92; object-fit: cover; object-position: center 61%; border: 1px solid #e7edf2; border-radius: .3rem; transition: transform .38s cubic-bezier(.2,.7,.2,1); }
+.cooking-book-preview img:first-child { grid-column: 1 / 3; transform: rotate(-12deg); }
+.cooking-book-preview img:last-child { grid-column: 2 / 4; transform: rotate(9deg); }
+.cooking-book[open] .cooking-book-preview img:first-child { transform: translateX(-.2rem) rotate(-17deg); }
+.cooking-book[open] .cooking-book-preview img:last-child { transform: translateX(.2rem) rotate(14deg); }
+.cooking-book .cooking-gallery { margin-top: .75rem; }
+.cooking-book[open] .cooking-card { animation: cookbook-spread .44s cubic-bezier(.18,.68,.26,1) both; }
+.cooking-book[open] .cooking-card:nth-child(2) { animation-delay: .055s; }
+.cooking-book[open] .cooking-card:nth-child(3) { animation-delay: .11s; }
+.cooking-book[open] .cooking-card:nth-child(4) { animation-delay: .165s; }
+@keyframes cookbook-spread { from { opacity: 0; transform: translateY(-.85rem) scale(.94); } to { opacity: 1; transform: none; } }
+.cooking-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: clamp(.6rem, 1.25vw, .95rem); }
+.cooking-card, .interest-tile, .interest-feature { min-width: 0; border-radius: .85rem; overflow: clip; background: #f2f5f7; }
+.cooking-card summary { display: flex; flex-direction: column; }
+.cooking-card img, .cooking-art { display: block; width: 100%; height: clamp(10rem, 17vw, 14rem); }
+.cooking-card img { object-fit: cover; object-position: 50% 64%; }
+.cooking-dish img { object-position: 50% 56%; }
+.cooking-caption { display: flex; order: -1; align-items: center; justify-content: space-between; gap: .4rem; min-height: 4rem; padding: .65rem .75rem; font-size: clamp(.98rem, 1.6vw, 1.13rem); line-height: 1.16; font-weight: 600; }
+.cooking-caption .journey-toggle { width: 1.5rem; }
+.cooking-pasta .cooking-caption { background: var(--olive-wood); color: #fff; }
+.cooking-dish .cooking-caption { background: var(--lavender-grey); color: #172b2d; }
+.cooking-slow .cooking-caption { background: #634e42; color: #fff; }
+.cooking-baking .cooking-caption { background: var(--granite); color: #fff; }
+.cooking-card summary:hover .cooking-caption { filter: brightness(1.08); }
+.cooking-card summary:focus-visible { outline-color: #fff; }
+.cooking-note { padding: .85rem .75rem; color: #203737; }
+.recipe-steps { display: grid; gap: .38rem; margin: .65rem 0 0; padding-inline-start: 1.25rem; font-size: .9rem; line-height: 1.35; }
+.recipe-steps li::marker { color: var(--granite); font-weight: 700; }
+.interests details[open] > .cooking-note { animation: journey-arrive .3s ease-out both; }
+
+.interest-art { display: block; width: 100%; height: clamp(8rem, 19vw, 12rem); }
+.cooking-slow .cooking-art { background: #d7c7b8; color: #594136; }
+.cooking-baking .cooking-art { background: #dbe7e3; color: #335657; }
+
+.interest-workshop {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.8rem, 2vw, 1.3rem);
+}
+.interest-piano .interest-art { background: var(--lavender-grey); }
+.interest-crafts .interest-art { background: #d5c7bc; color: #543e35; }
+.interest-tile-copy, .interest-feature-copy { padding: clamp(1.05rem, 2.9vw, 1.7rem); }
+.interest-tile-copy h4 { font-size: clamp(1.24rem, 2.65vw, 1.7rem); line-height: 1.12; letter-spacing: -.035em; }
+.interest-tile-copy p { margin-top: .45rem; }
+
+.interest-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+}
+.interest-feature-art { display: block; width: 100%; height: clamp(8rem, 20vw, 12rem); }
+.interest-music { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); background: #2d4647; color: #f7fafb; }
+.music-stations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; min-width: 0; margin-top: .9rem; padding: 0; border: 0; }
+.music-stations legend { margin-bottom: .4rem; padding: 0; color: #dce8ef; font-size: .86rem; }
+.music-stations label { position: relative; cursor: var(--interactive-cursor); }
+.music-stations label span { display: flex; align-items: center; min-height: 2.45rem; padding: .4rem .6rem; border: 1px solid #c5d5e465; border-radius: .45rem; color: #f7fafb; font-size: .87rem; font-weight: 600; line-height: 1.18; transition: color .18s ease, background .18s ease; }
+.music-stations label:hover span { background: var(--granite); }
+.music-stations input:checked + span { background: var(--pale-sky); color: #203737; }
+.music-stations input:focus-visible + span { outline: 2px solid #f7fafb; outline-offset: 2px; }
+.music-player { margin: clamp(.75rem, 2.5vw, 1.5rem); padding: clamp(.75rem, 2vw, 1.25rem); border: 1px solid #c5d5e466; border-radius: .65rem; background: #203536; }
+.music-track { display: grid; grid-template-columns: clamp(4.7rem, 13vw, 8.15rem) minmax(0, 1fr); align-items: center; gap: clamp(.65rem, 2.3vw, 1.4rem); min-height: 8rem; }
+.music-track[hidden] { display: none; }
+.music-track:not([hidden]) > div { animation: journey-arrive .28s ease-out both; }
+.music-track h4 { font-size: clamp(1.1rem, 2.6vw, 1.65rem); line-height: 1.09; letter-spacing: -.035em; }
+.music-track p { margin-top: .26rem; color: #dce8ef; font-size: .95rem; }
+.music-track a { display: inline-block; margin-top: .6rem; color: #f7fafb; font-size: .86rem; text-underline-offset: .22em; }
+.track-wos { --record-color: var(--pale-sky); }
+.track-cole { --record-color: #bc9c7e; }
+.track-kendrick { --record-color: var(--lavender-grey); }
+.track-drake { --record-color: #a0bbad; }
+.music-record {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #c5d5e48c;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, #31474a 0 3px, #203536 4px 7px);
+  box-shadow: 0 .32rem .7rem #101b1c72;
+}
+.music-record span { display: grid; width: 41%; aspect-ratio: 1; place-items: center; border-radius: 50%; background: var(--record-color); color: #172b2d; font-size: clamp(.8rem, 2vw, 1.15rem); font-weight: 700; }
+.music-track:not([hidden]) .music-record { animation: cue-record .63s cubic-bezier(.2,.7,.22,1) both; }
+@keyframes cue-record { from { opacity: .35; transform: translateX(-.35rem) rotate(-120deg) scale(.91); } to { opacity: 1; transform: none; } }
+.interest-driving { background: #e8dfd4; }
+.interest-driving .interest-feature-art { color: var(--granite); }
+
+@media (max-width: 53rem) {
+  .cooking-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 36rem) {
+  .interests-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .interest-workshop, .interest-feature { grid-template-columns: 1fr; }
+  .interest-feature-art { height: 8.2rem; }
+  .music-player { margin-top: 0; }
+  .music-track { min-height: 5.5rem; }
+}
+@media (max-width: 28rem) {
+  .cooking-gallery { grid-template-columns: 1fr; }
+}

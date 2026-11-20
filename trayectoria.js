@@ -1,4 +1,4 @@
-for (const selector of document.querySelectorAll('.section-switch, .leadership-discs')) {
+for (const selector of document.querySelectorAll('.section-switch, .leadership-discs, .music-stations')) {
   const options = Array.from(selector.querySelectorAll('input[aria-controls]'), (input) => {
     const target = document.getElementById(input.getAttribute('aria-controls'));
     const isWavePoint = target.matches('.wave-point');
@@ -16,7 +16,30 @@ for (const selector of document.querySelectorAll('.section-switch, .leadership-d
     }
   }
 
-  selector.addEventListener('change', showSelection);
+  if (selector.matches('.section-switch')) {
+    function followSectionLink() {
+      const anchor = document.getElementById(location.hash.slice(1));
+      const option = options.find(({ target }) => anchor && target.contains(anchor));
+      if (!option) return;
+
+      const wasHidden = option.target.hidden;
+      option.input.checked = true;
+      showSelection();
+      if (wasHidden) requestAnimationFrame(() => anchor.scrollIntoView());
+    }
+
+    selector.addEventListener('change', (event) => {
+      const option = options.find(({ input }) => input === event.target);
+      if (!option) return;
+      showSelection();
+      location.hash = option.target.id;
+      option.target.scrollIntoView();
+    });
+    window.addEventListener('hashchange', followSectionLink);
+    followSectionLink();
+  } else {
+    selector.addEventListener('change', showSelection);
+  }
   window.addEventListener('pageshow', showSelection);
   showSelection();
 }
@@ -129,7 +152,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }, { rootMargin: '0px 0px -8% 0px' });
 
   for (const section of document.querySelectorAll('[data-journey-reveal]')) {
-    if (section.getBoundingClientRect().top <= window.innerHeight) continue;
+    if (!section.closest('[hidden]') && section.getBoundingClientRect().top <= window.innerHeight) continue;
     section.classList.add('journey-awaiting');
     journeyObserver.observe(section);
   }

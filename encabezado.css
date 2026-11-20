@@ -1,16 +1,38 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("assets/SpaceGrotesk-Latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 :root {
   --olive-wood: #7e6551;
   --granite: #466362;
   --lavender-grey: #8896ab;
   --pale-sky: #c5d5e4;
+  --interactive-cursor: pointer;
   background: var(--pale-sky);
   color: #f7fafb;
-  font-family: "Segoe UI", system-ui, sans-serif;
+  --portfolio-font: "Space Grotesk", system-ui, sans-serif;
+  font-family: var(--portfolio-font);
+  font-weight: 400;
   scroll-padding-top: var(--header-offset, 6rem);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 body, h1, p, fieldset { margin: 0; }
+h1, h2, h3 { font-weight: 700; }
+h4, strong, button { font-weight: 600; }
+button { font-family: inherit; }
+
+@media (hover: hover) and (pointer: fine) {
+  :root {
+    --interactive-cursor: url("assets/cursor-basquet.svg") 12 12, pointer;
+    cursor: url("assets/cursor-basquet.svg") 12 12, auto;
+  }
+  a[href] { cursor: var(--interactive-cursor); }
+}
 
 .site-header {
   position: sticky;
@@ -30,7 +52,7 @@ body, h1, p, fieldset { margin: 0; }
   gap: 1rem;
 }
 
-.identity h1 { font-size: 1.15rem; font-weight: 650; letter-spacing: -.035em; }
+.identity h1 { font-size: 1.15rem; font-weight: 700; letter-spacing: -.035em; }
 .identity p { margin-top: .2rem; color: #e1eaf0; font-size: .875rem; }
 
 .header-navigation { display: grid; justify-items: center; gap: .43rem; padding-block: .5rem; }
@@ -45,14 +67,14 @@ body, h1, p, fieldset { margin: 0; }
   background: #2e4545;
 }
 
-.section-switch label { position: relative; cursor: pointer; }
+.section-switch label { position: relative; cursor: var(--interactive-cursor); }
 .section-switch label span {
   display: block;
   padding: .55rem clamp(.68rem, 1.6vw, 1.15rem);
   border-radius: 2rem;
   white-space: nowrap;
   font-size: .875rem;
-  font-weight: 650;
+  font-weight: 600;
   transition: color .18s ease, background .18s ease;
 }
 .section-switch label:hover span { background: var(--granite); }
@@ -94,7 +116,7 @@ body, h1, p, fieldset { margin: 0; }
   gap: clamp(.65rem, 2vw, 1.65rem);
   color: #e1eaf0;
   font-size: .875rem;
-  font-weight: 550;
+  font-weight: 600;
 }
 .profile-links span + span { padding-left: clamp(.65rem, 2vw, 1.65rem); border-left: 1px solid var(--lavender-grey); }
 

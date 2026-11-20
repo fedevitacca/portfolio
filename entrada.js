@@ -76,7 +76,7 @@ document.addEventListener('click', (event) => {
 });
 
 document.addEventListener('change', (event) => {
-  if (event.target.matches('.section-switch input, .leadership-discs input')) playButtonSound('select');
+  if (event.target.matches('.section-switch input, .leadership-discs input, .music-stations input')) playButtonSound('select');
 });
 
 entryButton.addEventListener('click', () => {

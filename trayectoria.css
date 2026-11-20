@@ -39,7 +39,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
 .journey-school { --chapter-color: var(--lavender-grey); --poster-ink: #142829; }
 .journey-team { --chapter-color: var(--olive-wood); --poster-ink: #fff; }
 .journey-community { --chapter-color: var(--pale-sky); --poster-ink: #142829; }
-.journey summary { list-style: none; cursor: pointer; }
+.journey summary { list-style: none; cursor: var(--interactive-cursor); }
 .journey summary::-webkit-details-marker { display: none; }
 .journey summary:focus-visible { outline: 2px solid currentColor; outline-offset: -5px; }
 
@@ -136,7 +136,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
   border-radius: .8rem .8rem 0 0;
   background: #203536;
 }
-.disc-option { position: relative; display: grid; align-content: start; justify-items: center; gap: .65rem; min-width: 0; padding: clamp(.7rem, 2.5vw, 1.4rem) .42rem .78rem; cursor: pointer; text-align: center; }
+.disc-option { position: relative; display: grid; align-content: start; justify-items: center; gap: .65rem; min-width: 0; padding: clamp(.7rem, 2.5vw, 1.4rem) .42rem .78rem; cursor: var(--interactive-cursor); text-align: center; }
 .disc-option + .disc-option { border-left: 1px solid #c5d5e445; }
 .disc-planning { --disc-accent: var(--pale-sky); --disc-angle: -35deg; }
 .disc-speaking { --disc-accent: var(--olive-wood); --disc-angle: 22deg; }
@@ -161,7 +161,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
 .disc-label { color: #e0e8ed; font-size: .91rem; line-height: 1.2; }
 .disc-option input:checked + .disc-face { border-color: var(--pale-sky); background-color: var(--disc-accent); transform: rotate(0); }
 .disc-option input:checked + .disc-face .disc-center { background: #eff4f7; border-color: #20353655; }
-.disc-option input:checked ~ .disc-label { font-weight: 700; color: white; }
+.disc-option input:checked ~ .disc-label { font-weight: 600; color: white; }
 .disc-option input:focus-visible + .disc-face { outline: 2px solid white; outline-offset: 4px; }
 @media (hover: hover) {
   .disc-option:hover .disc-face { transform: rotate(calc(var(--disc-angle) + 65deg)); }
@@ -190,12 +190,12 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
   border-radius: 50%;
   background: transparent;
   color: #344e50;
-  font: 600 clamp(.72rem, 1.3vw, .82rem)/1 "Segoe UI", system-ui, sans-serif;
+  font: 600 clamp(.72rem, 1.3vw, .82rem)/1 var(--portfolio-font);
   transform: translate(-50%, -50%);
-  cursor: pointer;
+  cursor: var(--interactive-cursor);
 }
 .wave-point::before { content: ""; width: .6rem; aspect-ratio: 1; border: 1px solid #344e50; border-radius: .13rem; background: var(--wave-color); transition: transform .18s ease, box-shadow .18s ease; }
-.wave-point[aria-pressed="true"] { color: #203737; font-weight: 750; }
+.wave-point[aria-pressed="true"] { color: #203737; }
 .wave-point[aria-pressed="true"]::before { transform: scale(1.24); box-shadow: 0 0 0 3px #e7edf2, 0 0 0 4px #466362a0; }
 .wave-point:focus-visible { outline: 2px solid #203737; outline-offset: 1px; }
 .wave-point:hover span, .wave-point:focus-visible span { text-decoration: underline; text-underline-offset: .15em; }
@@ -218,7 +218,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
   border-radius: .7rem;
   color: var(--tile-ink, #203737);
   background: var(--tile-back, #f2f5f7);
-  cursor: pointer;
+  cursor: var(--interactive-cursor);
   transition: transform .18s ease, background-color .18s ease, box-shadow .18s ease;
 }
 .tile-school { --tile-back: #dde5ef; }
@@ -242,7 +242,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
   border-radius: .45rem;
   color: white;
   background: #203737;
-  font: 650 .81rem/1.2 "Segoe UI", system-ui, sans-serif;
+  font: 600 .81rem/1.2 var(--portfolio-font);
   text-align: center;
   pointer-events: none;
   opacity: 0;
@@ -259,8 +259,8 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
 .leadership-preview > div { min-width: 0; }
 .leadership-preview img { width: clamp(3.35rem, 12vw, 6rem); height: auto; aspect-ratio: 1.2; object-fit: cover; object-position: center 54%; border-radius: .38rem; }
 .leadership-preview p { margin: .2rem 0 .35rem; }
-.leadership-preview a { color: #203737; font-weight: 650; text-underline-offset: .17em; }
-.leadership-preview-close { position: absolute; top: .55rem; right: .55rem; width: 2.35rem; aspect-ratio: 1; border: 1px solid #46636260; border-radius: .48rem; color: #203737; background: #e7edf2; font: 1.3rem/1 system-ui, sans-serif; cursor: pointer; }
+.leadership-preview a { color: #203737; font-weight: 600; text-underline-offset: .17em; }
+.leadership-preview-close { position: absolute; top: .55rem; right: .55rem; width: 2.35rem; aspect-ratio: 1; border: 1px solid #46636260; border-radius: .48rem; color: #203737; background: #e7edf2; font: 600 1.3rem/1 var(--portfolio-font); cursor: var(--interactive-cursor); }
 
 .journey-features { display: grid; gap: 1rem; margin-block: clamp(1.5rem, 5vw, 3rem); }
 .journey-feature {
@@ -318,8 +318,8 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
   color: var(--shape-ink);
   text-align: left;
   font: inherit;
-  font-weight: 650;
-  cursor: pointer;
+  font-weight: 600;
+  cursor: var(--interactive-cursor);
   transition: border-radius .65s cubic-bezier(.22,.73,.24,1), filter .2s ease;
 }
 .chapter-shape:first-child { grid-row: span 2; align-items: end; }
@@ -350,7 +350,7 @@ main:has(> #trayectoria:not([hidden])) > .photo-stage {
 body:has(.chapter-dialog[open]) { overflow: hidden; }
 .chapter-dialog-heading { display: flex; align-items: start; justify-content: space-between; gap: .75rem; padding: clamp(1.2rem, 4.5vw, 2.6rem); background: var(--shape-color); color: var(--shape-ink); }
 .chapter-dialog-heading h3 { max-width: 19ch; font-size: clamp(1.7rem, 5.8vw, 4rem); line-height: .99; letter-spacing: -.055em; }
-.chapter-dialog-heading button { padding: .42rem .72rem; border: 1px solid currentColor; border-radius: 2rem; background: transparent; color: inherit; font: 650 .86rem/1.2 "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+.chapter-dialog-heading button { padding: .42rem .72rem; border: 1px solid currentColor; border-radius: 2rem; background: transparent; color: inherit; font: 600 .86rem/1.2 var(--portfolio-font); cursor: var(--interactive-cursor); }
 .chapter-dialog-heading button:hover { background: #ffffff22; }
 .chapter-dialog-heading button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .chapter-dialog-content { padding: clamp(1.15rem, 4.5vw, 2.6rem); }
@@ -367,9 +367,10 @@ body:has(.chapter-dialog[open]) { overflow: hidden; }
 .journey-steps li:nth-child(3) { border-color: var(--olive-wood); }
 
 .journey-note { margin-top: 1rem; border-top: 1px solid #48636350; }
-.journey-note > summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-weight: 650; }
+.journey-note > summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-weight: 600; }
 .journey-note > summary { padding: .78rem 0 0; }
 .journey-note-body { padding: .75rem 0 0; }
+.journey-note-body p + p { margin-top: .65rem; }
 
 .journey-card[open] > .journey-body > *, .journey details[open] > .journey-note-body { animation: journey-arrive .36s ease-out both; }
 .journey-card[open] > .journey-body > :nth-child(2) { animation-delay: .07s; }
